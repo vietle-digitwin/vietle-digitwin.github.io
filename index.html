@@ -11,7 +11,7 @@
   HƯỚNG DẪN CHỈNH SỬA
   - Các chỗ có class="ph" (viền gạch đứt màu cam) là dữ liệu mẫu: thay bằng thông tin thật rồi xoá class "ph".
   - Muốn tắt viền cam cho tất cả: đổi  body class="demo"  thành  body class="" .
-  - Ảnh đại diện: đặt file avatar.jpg cạnh index.html, rồi bỏ comment thẻ <img> trong phần .avatar.
+  - Ảnh đại diện: thay file avatar.webp cạnh index.html.
 -->
 <style>
   :root{
@@ -69,8 +69,8 @@
   .dwg{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--ink-3);text-transform:uppercase;display:flex;gap:14px;flex-wrap:wrap}
   .dwg em{font-style:normal;color:var(--accent)}
   .id{display:flex;gap:20px;align-items:center;margin:22px 0 18px}
-  .avatar{flex:none;width:92px;height:92px;border:1.5px solid var(--line-2);background:var(--panel);display:grid;place-items:center;color:var(--accent);font-family:var(--head);font-size:34px;font-weight:700;overflow:hidden;position:relative}
-  .avatar::after{content:"";position:absolute;inset:6px;border:1px dashed var(--line-2);pointer-events:none}
+  .avatar{flex:none;width:112px;height:112px;padding:5px;border:1.5px solid var(--line-2);background:var(--panel);display:grid;place-items:center;color:var(--accent);font-family:var(--head);font-size:34px;font-weight:700;overflow:visible;position:relative}
+  .avatar::after{content:"";position:absolute;inset:-5px;border:1px dashed var(--line-2);pointer-events:none}
   .avatar img{width:100%;height:100%;object-fit:cover}
   .tag{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--twin)}
   h1{font-family:var(--head);font-size:clamp(36px,5.2vw,58px);line-height:1.05;letter-spacing:-.025em;margin-top:6px;font-weight:700}
@@ -158,7 +158,7 @@
     .fblock > div:nth-child(2n){border-right:none}
     .fblock > div:nth-child(-n+2){border-bottom:1px solid var(--line)}
     .chain{padding-left:40px}
-    .avatar{width:68px;height:68px;font-size:26px}
+    .avatar{width:80px;height:80px;font-size:26px}
     .id{gap:14px}
     .dim{display:none}
     .viewport .dt-read span:first-child,.vp-head span,.vp-foot span:first-child{display:none}
@@ -327,7 +327,7 @@
           <div>
             <div class="dwg"><span>DWG <em>LTV-001</em></span><span>REV <em>A</em></span><span>SCALE 1:1</span></div>
             <div class="id">
-              <div class="avatar">TV<!-- <img src="avatar.jpg" alt="Lê Tuấn Việt"> --></div>
+              <div class="avatar"><img src="avatar.webp" alt="Ảnh đại diện Lê Tuấn Việt" width="112" height="112"></div>
               <div>
                 <div class="tag">Digital Twin · Cơ điện tử</div>
                 <h1>Lê Tuấn Việt</h1>
